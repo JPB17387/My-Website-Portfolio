@@ -1,0 +1,41 @@
+{
+  "name": "jhon-paul-baonil-web-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Personal engineering portfolio and case study showcase for Jhon Paul Baonil.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JPB17387/My-Website-Portfolio.git"
+  },
+  "keywords": [
+    "portfolio",
+    "react",
+    "vite",
+    "tailwindcss",
+    "full-stack"
+  ],
+  "author": "Jhon Paul Baonil",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/JPB17387/My-Website-Portfolio/issues"
+  },
+  "homepage": "https://github.com/JPB17387/My-Website-Portfolio#readme",
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.10",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.2.0"
+  }
+}
