@@ -36,8 +36,8 @@ jobs:
       - name: Build with Vite
         run: npm run build
         # If you later add a contact form endpoint secret, uncomment below:
-          env:
-            VITE_CONTACT_ENDPOINT: ${{ secrets.VITE_CONTACT_ENDPOINT }}
+        env:
+          VITE_CONTACT_ENDPOINT: ${{ secrets.VITE_CONTACT_ENDPOINT }}
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
